@@ -58,7 +58,7 @@
                     <TextField fx:id="txtMarca" promptText="Ej: Mercedes" GridPane.columnIndex="1" GridPane.rowIndex="2" />
                     
                     <Label style="-fx-font-weight: bold;" text="Modelo:*" GridPane.columnIndex="0" GridPane.rowIndex="3" />
-                    <TextField fx:id="txtModelo" promptText="Ej: Sprinter" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                    <TextField fx:id="txtModelo" promptText="Ej: 2006" GridPane.columnIndex="1" GridPane.rowIndex="3" />
                     
                     <Label style="-fx-font-weight: bold;" text="Capacidad Carga (kg):*" GridPane.columnIndex="0" GridPane.rowIndex="4" />
                     <TextField fx:id="txtCapacidad" promptText="Ej: 1500.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
